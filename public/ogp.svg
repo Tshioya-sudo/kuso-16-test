@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1b4b"/>
+      <stop offset="100%" style="stop-color:#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="280" font-family="Arial Black, sans-serif" font-size="80" font-weight="bold" fill="white" text-anchor="middle">クソ版16診断テスト</text>
+  <text x="600" y="380" font-family="Georgia, serif" font-size="36" fill="#a5b4fc" text-anchor="middle">12の質問に答えるだけで、あなたのクソな本性が明らかに。</text>
+</svg>
